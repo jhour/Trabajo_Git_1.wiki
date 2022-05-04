@@ -1,0 +1,1 @@
+El logo representa el esfuerzo de todos los trabajadores para cumplir con el objetivo de la compañía.
