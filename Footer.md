@@ -1,0 +1,1 @@
+El pie de página funciona de la siguiente manera.
